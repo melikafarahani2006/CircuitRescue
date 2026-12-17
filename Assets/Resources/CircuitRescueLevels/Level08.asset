@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f082149caf84621932c0de1a46821f9, type: 3}
+  m_Name: Level08
+  m_EditorClassIdentifier:
+  size: 4
+  source: 8
+  targetA: 3
+  targetB: 14
+  cells:
+  - solution: 3
+    startTurns: 2
+    locked: 0
+  - solution: 6
+    startTurns: 2
+    locked: 0
+  - solution: 3
+    startTurns: 2
+    locked: 0
+  - solution: 6
+    startTurns: 0
+    locked: 0
+  - solution: 3
+    startTurns: 3
+    locked: 0
+  - solution: 12
+    startTurns: 2
+    locked: 0
+  - solution: 5
+    startTurns: 0
+    locked: 0
+  - solution: 5
+    startTurns: 3
+    locked: 0
+  - solution: 12
+    startTurns: 1
+    locked: 0
+  - solution: 6
+    startTurns: 2
+    locked: 0
+  - solution: 10
+    startTurns: 0
+    locked: 0
+  - solution: 13
+    startTurns: 0
+    locked: 0
+  - solution: 3
+    startTurns: 0
+    locked: 1
+  - solution: 9
+    startTurns: 0
+    locked: 0
+  - solution: 6
+    startTurns: 3
+    locked: 0
+  - solution: 9
+    startTurns: 3
+    locked: 0
